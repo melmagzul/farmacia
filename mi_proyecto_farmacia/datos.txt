@@ -1,0 +1,5 @@
+PRODUCTO_MED;MED001;Paracetamol 500mg;5.50;100;false;ACME Labs
+PRODUCTO_MED;MED002;Amoxicilina 500mg;8.75;50;true;PharmaGuate
+PRODUCTO_INS;INS001;Gel Antibacterial 250ml;4.20;80;Cuidado Personal
+CLIENTE;C001;Juan Pérez;5555-1111
+CLIENTE;C002;María López;5555-2222
